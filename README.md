@@ -1,5 +1,7 @@
 # SyllabusGPT
 
+**🔗 Live demo: [syllabus-gpt.onrender.com](https://syllabus-gpt.onrender.com)**. Click "Try a sample course" to explore. The demo runs in search-only mode (no AI key), and the free server may take up to a minute to wake up.
+
 **Study from your own syllabus, not the whole internet.** Upload your course syllabus, past question papers and notes. SyllabusGPT answers questions with clickable citations, finds the questions that repeat every year, and builds a day-by-day revision plan.
 
 General chatbots don't know *your* university's syllabus or what your exams actually ask. SyllabusGPT uses retrieval-augmented generation (RAG) over the files you upload, so every answer is grounded in your own materials and cites the page it came from.
