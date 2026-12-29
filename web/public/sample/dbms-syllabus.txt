@@ -1,0 +1,19 @@
+SAMPLE SYLLABUS (made-up demo data, not an official university document)
+Course: Database Management Systems (DBMS)   Credits: 4
+
+UNIT I - Introduction to Databases (9 hours)
+Purpose of database systems, file system vs DBMS, data abstraction, data independence, three-schema architecture, database users and administrators, database languages DDL and DML, ER model: entities, attributes, relationships, cardinality, weak entity sets, generalization and specialization, ER to relational mapping.
+
+UNIT II - Relational Model and SQL (9 hours)
+Relational model concepts, keys: super key, candidate key, primary key, foreign key, integrity constraints, relational algebra: select, project, join, union, set difference, division, tuple relational calculus. SQL: DDL, DML, aggregate functions, GROUP BY, HAVING, nested queries, joins, views, triggers, stored procedures.
+---
+UNIT III - Database Design and Normalization (9 hours)
+Functional dependencies, Armstrong's axioms, closure of attributes, canonical cover, anomalies, decomposition, lossless join, dependency preservation, normal forms 1NF, 2NF, 3NF, BCNF, multivalued dependencies and 4NF.
+
+UNIT IV - Transactions and Concurrency Control (9 hours)
+Transaction concept, ACID properties, transaction states, schedules, serializability: conflict and view serializability, precedence graph, recoverable schedules, lock-based protocols, two-phase locking, deadlock handling, timestamp ordering protocol.
+
+UNIT V - Storage, Indexing and Recovery (9 hours)
+File organization, indexing: primary, secondary, dense and sparse indexes, B-tree and B+ tree, hashing: static and dynamic, query processing basics, recovery: log-based recovery, checkpoints, shadow paging, introduction to NoSQL databases.
+
+Text books: Silberschatz, Korth, Sudarshan - Database System Concepts. Elmasri, Navathe - Fundamentals of Database Systems.

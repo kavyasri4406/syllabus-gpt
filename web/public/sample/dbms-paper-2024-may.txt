@@ -1,0 +1,16 @@
+SAMPLE QUESTION PAPER (demo data) - DBMS End Semester Exam, May 2024
+Time: 3 hours   Max marks: 60
+
+PART A (5 x 2 = 10 marks)
+1. What is data independence? (2 marks)
+2. Define a foreign key with an example. (2 marks)
+3. What are ACID properties? (2 marks)
+4. What is a trigger in SQL? (2 marks)
+5. Differentiate dense and sparse index. (2 marks)
+
+PART B (5 x 10 = 50 marks)
+6. Describe the three-schema architecture and explain logical and physical data independence. (10 marks)
+7. Explain the various relational algebra operations with examples. (10 marks)
+8. What is normalization? Explain 2NF, 3NF and BCNF with examples. (10 marks)
+9. Explain the two-phase locking protocol and how it ensures serializability. (10 marks)
+10. Explain log-based recovery and checkpoints. (10 marks)

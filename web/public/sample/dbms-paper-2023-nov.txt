@@ -1,0 +1,16 @@
+SAMPLE QUESTION PAPER (demo data) - DBMS End Semester Exam, November 2023
+Time: 3 hours   Max marks: 60
+
+PART A (5 x 2 = 10 marks)
+1. Define data independence. (2 marks)
+2. What is a weak entity set? (2 marks)
+3. Differentiate between primary key and candidate key. (2 marks)
+4. State the ACID properties of a transaction. (2 marks)
+5. What is a dense index? (2 marks)
+
+PART B (5 x 10 = 50 marks)
+6. Explain the three-schema architecture of a DBMS with a neat diagram. (10 marks)
+7. Draw an ER diagram for a university database and convert it into relational tables. (10 marks)
+8. Explain 1NF, 2NF, 3NF and BCNF with suitable examples. (10 marks)
+9. Explain conflict serializability and how to test it using a precedence graph. (10 marks)
+10. Explain B+ tree insertion and deletion with an example. (10 marks)

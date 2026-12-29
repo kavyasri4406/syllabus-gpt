@@ -1,0 +1,16 @@
+SAMPLE QUESTION PAPER (demo data) - DBMS End Semester Exam, November 2024
+Time: 3 hours   Max marks: 60
+
+PART A (5 x 2 = 10 marks)
+1. Define weak entity set with an example. (2 marks)
+2. List the ACID properties of transactions. (2 marks)
+3. What is a view in SQL? (2 marks)
+4. What is a canonical cover? (2 marks)
+5. Define deadlock. (2 marks)
+
+PART B (5 x 10 = 50 marks)
+6. Draw an ER diagram for a hospital database and map it to relational tables. (10 marks)
+7. Write SQL queries using GROUP BY, HAVING and nested queries for an employee database. (10 marks)
+8. Explain BCNF and 3NF with examples and compare them. (10 marks)
+9. Explain conflict serializability with a precedence graph example. (10 marks)
+10. Explain B+ tree indexing with insertion example. (10 marks)

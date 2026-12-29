@@ -1,0 +1,7 @@
+[
+  { "file": "dbms-syllabus.txt", "subject": "DBMS (sample)", "kind": "syllabus" },
+  { "file": "dbms-paper-2023-nov.txt", "subject": "DBMS (sample)", "kind": "paper" },
+  { "file": "dbms-paper-2024-may.txt", "subject": "DBMS (sample)", "kind": "paper" },
+  { "file": "dbms-paper-2024-nov.txt", "subject": "DBMS (sample)", "kind": "paper" },
+  { "file": "dbms-notes-normalization.txt", "subject": "DBMS (sample)", "kind": "notes" }
+]

@@ -1,0 +1,14 @@
+SAMPLE NOTES (demo data) - Normalization
+
+Normalization is the process of organizing relations to reduce redundancy and remove insertion, update and deletion anomalies. It works by decomposing a relation into smaller relations using functional dependencies.
+
+1NF: every attribute holds atomic (indivisible) values; no repeating groups.
+2NF: the relation is in 1NF and every non-prime attribute is fully functionally dependent on every candidate key (no partial dependency). Partial dependencies only arise with composite keys.
+3NF: the relation is in 2NF and no non-prime attribute is transitively dependent on a candidate key. Formally, for every FD X -> A, either X is a super key or A is a prime attribute.
+BCNF: for every non-trivial FD X -> A, X must be a super key. BCNF is stricter than 3NF; every BCNF relation is in 3NF but not every 3NF relation is in BCNF. A BCNF decomposition is always lossless but may not preserve dependencies, while 3NF decomposition can always be both lossless and dependency preserving.
+
+Example: Student(roll_no, course_id, student_name, course_name, instructor). FDs: roll_no -> student_name, course_id -> course_name, course_id -> instructor. Key is (roll_no, course_id). student_name depends only on roll_no, a partial dependency, so the relation is not in 2NF. Decompose into Student(roll_no, student_name), Course(course_id, course_name, instructor) and Enrolment(roll_no, course_id).
+---
+Lossless join: a decomposition of R into R1 and R2 is lossless if R1 ∩ R2 -> R1 or R1 ∩ R2 -> R2 holds.
+Dependency preservation: the union of the FDs that hold on the decomposed relations implies all original FDs.
+Attribute closure X+: start with X, repeatedly add A whenever Y -> A holds and Y is a subset of the current set. X is a super key if X+ contains all attributes.
